@@ -1,0 +1,45 @@
+{
+ "nom": "MCIE ITSM",
+ "prefixe": "mcie-itsm-",
+ "slug": "mcie-itsm",
+ "licence": "MIT",
+ "couverture": "tableau.png",
+ "manuels": [
+  {
+   "cle": "manuel-1-installation-iso",
+   "titre": "Manuel 1 — Installer et mettre en service",
+   "sous": "ISO ou zip, premier démarrage, liste de contrôle",
+   "guides": [
+    1,
+    10
+   ],
+   "annexes": [
+    "annexe-installation-mise-a-jour"
+   ],
+   "image": "artwork/splash-1024x768.png"
+  },
+  {
+   "cle": "manuel-2-mcie-itsm",
+   "titre": "Manuel 2 — MCIE ITSM",
+   "sous": "Utiliser, administrer et exploiter MCIE ITSM",
+   "guides": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "cle": "manuel-3-creation-iso",
+   "titre": "Manuel 3 — Créer l'ISO",
+   "sous": "Pour le mainteneur : fabriquer, tester et publier l'ISO",
+   "guides": [
+    8
+   ],
+   "image": "artwork/splash-1024x768.png"
+  }
+ ]
+}

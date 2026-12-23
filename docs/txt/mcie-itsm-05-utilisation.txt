@@ -1,0 +1,4 @@
+# Utiliser MCIE ITSM au quotidien
+
+
+Volumes, délais en heures ouvrées, respect des SLA, satisfaction, répartition par catégorie, lieu, demandeur et matériel, activité par technicien. Les listes s'exportent en CSV.
